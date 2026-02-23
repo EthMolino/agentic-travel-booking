@@ -2,7 +2,7 @@
 
 ## 📋 Repository Details
 
-**Repository Name**: `virtuals-travel-booking`  
+**Repository Name**: `agentic-travel-booking`  
 **Description**: AI-powered travel booking service for ACP - Book flights and hotels with natural language  
 **Visibility**: Public
 
@@ -14,7 +14,7 @@ gh auth login
 
 # Create repo and push
 cd virtuals-travel-acp
-gh repo create virtuals-travel-booking \
+gh repo create agentic-travel-booking \
   --public \
   --description "AI-powered travel booking service for ACP - Book flights and hotels with natural language" \
   --source=. \
@@ -28,7 +28,7 @@ gh repo create virtuals-travel-booking \
 
 1. Go to https://github.com/new
 2. Fill in:
-   - **Repository name**: `virtuals-travel-booking`
+   - **Repository name**: `agentic-travel-booking`
    - **Description**: `AI-powered travel booking service for ACP - Book flights and hotels with natural language`
    - **Visibility**: Public
    - **Don't initialize** with README, .gitignore, or license (we already have them)
@@ -39,7 +39,7 @@ gh repo create virtuals-travel-booking \
 cd virtuals-travel-acp
 
 # Add remote (replace YOUR_USERNAME with your GitHub username)
-git remote add origin https://github.com/YOUR_USERNAME/virtuals-travel-booking.git
+git remote add origin https://github.com/YOUR_USERNAME/agentic-travel-booking.git
 
 # Push code
 git branch -M main
@@ -51,7 +51,7 @@ git push -u origin main
 Once pushed, the repo will contain:
 
 ```
-virtuals-travel-booking/
+agentic-travel-booking/
 ├── README.md                          # Main documentation
 ├── package.json                       # Dependencies
 ├── tsconfig.json                      # TypeScript config
@@ -97,7 +97,7 @@ virtuals-travel-booking/
 ## 🎯 After Pushing
 
 ### 1. Verify Upload
-- Visit `https://github.com/YOUR_USERNAME/virtuals-travel-booking`
+- Visit `https://github.com/YOUR_USERNAME/agentic-travel-booking`
 - Check all files are present
 - Verify README renders correctly
 
@@ -144,7 +144,7 @@ After creation, share the URL for:
 - Team collaboration
 - Documentation reference
 
-Format: `https://github.com/YOUR_USERNAME/virtuals-travel-booking`
+Format: `https://github.com/YOUR_USERNAME/agentic-travel-booking`
 
 ## ✅ Checklist
 

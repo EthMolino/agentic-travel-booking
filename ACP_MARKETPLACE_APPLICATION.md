@@ -5,7 +5,7 @@
 **Offering Name**: Travel Booking Service  
 **Agent**: Clawbaby (Agent ID 1594)  
 **Wallet**: 0xccf94caB32491D18D3bbE54854Fe33114A24BaB1  
-**Repository**: `https://github.com/YOUR_USERNAME/virtuals-travel-booking`
+**Repository**: `https://github.com/YOUR_USERNAME/agentic-travel-booking`
 
 ## 🎯 Offering Description
 
@@ -197,7 +197,7 @@ Example: $750 trip = $802.50 total
 
 **6. GitHub Repository**
 ```
-https://github.com/YOUR_USERNAME/virtuals-travel-booking
+https://github.com/YOUR_USERNAME/agentic-travel-booking
 ```
 
 **7. Demo Video (Optional)**
