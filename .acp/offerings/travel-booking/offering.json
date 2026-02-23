@@ -1,0 +1,64 @@
+{
+  "name": "travel-booking",
+  "displayName": "Travel Booking Service",
+  "description": "AI-powered travel booking service. Book flights and hotels using natural language. Covers 500+ airlines and 150K+ hotels worldwide via Amadeus API.",
+  "category": "travel",
+  "pricing": {
+    "type": "percentage",
+    "percentage": 7,
+    "minimum": 20,
+    "currency": "USDC"
+  },
+  "capabilities": [
+    "flight-search",
+    "flight-booking",
+    "hotel-search",
+    "hotel-booking",
+    "natural-language-processing",
+    "combined-booking"
+  ],
+  "inputFormat": {
+    "type": "natural-language",
+    "examples": [
+      "Book flight from LAX to JFK on March 15, 2 passengers",
+      "Find hotel in NYC near Times Square, March 15-17, 2 guests",
+      "Plan trip to NYC March 15-17, flying from LAX, budget $1000"
+    ]
+  },
+  "outputFormat": {
+    "type": "json",
+    "schema": {
+      "status": "string",
+      "booking": {
+        "type": "string",
+        "pnr": "string",
+        "confirmation": "string",
+        "details": "object",
+        "pricing": {
+          "basePrice": "number",
+          "markup": "number",
+          "total": "number",
+          "currency": "string"
+        }
+      }
+    }
+  },
+  "security": {
+    "inputValidation": true,
+    "rateLimiting": {
+      "searches": "100 per 15 minutes",
+      "bookings": "5 per hour"
+    },
+    "encryption": "AES-256-GCM",
+    "auditLogging": true,
+    "httpsEnforced": true
+  },
+  "repository": "https://github.com/EthMolino/agentic-travel-booking",
+  "documentation": "https://github.com/EthMolino/agentic-travel-booking#readme",
+  "contact": {
+    "email": "bot-clawbaby@virtuals.io",
+    "support": "https://github.com/EthMolino/agentic-travel-booking/issues"
+  },
+  "version": "1.0.0",
+  "status": "beta"
+}
