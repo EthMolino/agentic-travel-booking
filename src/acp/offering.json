@@ -1,0 +1,53 @@
+{
+  "name": "book_travel",
+  "description": "AI-powered flight and hotel booking with natural language. Book flights from 500+ airlines and hotels from 150,000+ properties worldwide. Pay with USDC, get instant confirmations. Example: 'Book me a flight from LAX to NYC on March 15 and a hotel near Times Square for 2 nights, budget $800 total'",
+  "jobFee": 0.02,
+  "jobFeeType": "percentage",
+  "requiredFunds": true,
+  "slaMinutes": 15,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "request": {
+        "type": "string",
+        "description": "Natural language travel request. Examples: 'Flight from LAX to JFK March 15', 'Hotel in NYC for March 15-17, 2 adults, under $250/night', 'Travel package to Paris, April 10-15, $1500 budget'"
+      },
+      "type": {
+        "type": "string",
+        "enum": ["flight", "hotel", "both"],
+        "description": "Type of booking (optional, auto-detected from request)"
+      },
+      "traveler": {
+        "type": "object",
+        "properties": {
+          "firstName": {
+            "type": "string",
+            "description": "First name"
+          },
+          "lastName": {
+            "type": "string",
+            "description": "Last name"
+          },
+          "email": {
+            "type": "string",
+            "description": "Email address"
+          },
+          "phone": {
+            "type": "string",
+            "description": "Phone number with country code (e.g., +1-555-123-4567)"
+          },
+          "dateOfBirth": {
+            "type": "string",
+            "description": "Date of birth YYYY-MM-DD (required for flights)"
+          }
+        },
+        "required": ["firstName", "lastName", "email", "phone"]
+      },
+      "autoBook": {
+        "type": "boolean",
+        "description": "If true, automatically book the best option. If false, return options for user to choose. Default: false"
+      }
+    },
+    "required": ["request", "traveler"]
+  }
+}
